@@ -1,0 +1,5 @@
+PASS: nine PNGs and a 61-frame GIF exist and contain visible content
+PASS: same 105/45 split, training-only scaler, class probabilities and CSV predictions
+PASS: 3D plane has probability 0.5; probe colors use the virginica column
+PASS: all 301 saved states reproduce the supplied accuracy history
+All checks passed. Plot labels, readability and interpretation also need visual review.

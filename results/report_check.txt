@@ -1,0 +1,7 @@
+PASS: report/main.tex compiled with Tectonic 0.17.0 (XeTeX), exit code 0.
+PASS: 9 PDF pages = cover + 7 body pages + teacher evaluation page.
+PASS: all six core figures and two Task 4 static figures are embedded.
+PASS: report name, ID, dates and validation counts checked in extractable PDF text.
+PASS: all 9 pages rendered and visually reviewed; no clipped text or orphan page.
+PASS: compiler log has no overfull boxes.
+SHA256: 4b6a59679024e6f7894a686f85139fdad9962b4f3dc151c9a2bd053a95b54774

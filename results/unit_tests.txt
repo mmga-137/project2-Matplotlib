@@ -1,0 +1,13 @@
+test_3d_probability_uses_named_class_even_if_columns_reversed (test_tasks.PlotTests.test_3d_probability_uses_named_class_even_if_columns_reversed) ... ok
+test_plane_avoids_dividing_by_zero_last_coefficient (test_tasks.PlotTests.test_plane_avoids_dividing_by_zero_last_coefficient) ... ok
+test_plane_points_are_actual_half_probability_inputs (test_tasks.PlotTests.test_plane_points_are_actual_half_probability_inputs) ... ok
+test_probability_panels_share_fixed_scale_and_column_order (test_tasks.PlotTests.test_probability_panels_share_fixed_scale_and_column_order) ... ok
+test_reference_classifier_counts (test_tasks.PlotTests.test_reference_classifier_counts) ... ok
+test_regions_keep_class_mapping_and_axes (test_tasks.PlotTests.test_regions_keep_class_mapping_and_axes) ... ok
+test_saved_state_uses_standardized_grid (test_tasks.PlotTests.test_saved_state_uses_standardized_grid) ... ok
+test_split_and_scaler_use_training_rows_only (test_tasks.PlotTests.test_split_and_scaler_use_training_rows_only) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.158s
+
+OK

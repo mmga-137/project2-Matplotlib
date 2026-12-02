@@ -1,0 +1,69 @@
+{
+  "archive": "project2-visualization-student.zip",
+  "archive_sha256": "09d6fad60230f790251e9aa1e2442b94c26ca1b3e190136b1b6555abfc19a142",
+  "files": [
+    {
+      "archive_entry": "README.md",
+      "local_file": "docs/COURSE_README.md",
+      "archive_sha256": "96c9f2a1c28841c9e549300783a990ea312094214f83ee76fee4dd2c816567f3",
+      "local_sha256": "96c9f2a1c28841c9e549300783a990ea312094214f83ee76fee4dd2c816567f3",
+      "identical_bytes": true
+    },
+    {
+      "archive_entry": "main.py",
+      "local_file": "docs/starter_main.py",
+      "archive_sha256": "9d4d9246436ae52cd91ec99acd4e46fefd55dae7a01e4de891f4572491498e92",
+      "local_sha256": "9d4d9246436ae52cd91ec99acd4e46fefd55dae7a01e4de891f4572491498e92",
+      "identical_bytes": true
+    },
+    {
+      "archive_entry": "requirements.txt",
+      "local_file": "requirements.txt",
+      "archive_sha256": "f32ad60d2d4a2e72979c535641ac42b1b54c08063ce42534c54a2475d1cf5135",
+      "local_sha256": "f32ad60d2d4a2e72979c535641ac42b1b54c08063ce42534c54a2475d1cf5135",
+      "identical_bytes": true
+    },
+    {
+      "archive_entry": "data/learning_states.npz",
+      "local_file": "data/learning_states.npz",
+      "archive_sha256": "a5d8d0a40c8813261aa8509e0365a679187e42b755329d8d0b9e859a0b4216ae",
+      "local_sha256": "a5d8d0a40c8813261aa8509e0365a679187e42b755329d8d0b9e859a0b4216ae",
+      "identical_bytes": true
+    },
+    {
+      "archive_entry": "data/learning_history.csv",
+      "local_file": "data/learning_history.csv",
+      "archive_sha256": "cc151998da235bf9f430c81bfad79639da05d923c960676a9f39d339b06b472e",
+      "local_sha256": "cc151998da235bf9f430c81bfad79639da05d923c960676a9f39d339b06b472e",
+      "identical_bytes": true
+    },
+    {
+      "archive_entry": "task-sources/Task-1.pdf",
+      "local_file": "task-sources/Task-1.pdf",
+      "archive_sha256": "3b38e5cf4f8c828da816a23eeb374746348feff45aeb85b4d584eeea6e29fef1",
+      "local_sha256": "3b38e5cf4f8c828da816a23eeb374746348feff45aeb85b4d584eeea6e29fef1",
+      "identical_bytes": true
+    },
+    {
+      "archive_entry": "task-sources/Task-2.pdf",
+      "local_file": "task-sources/Task-2.pdf",
+      "archive_sha256": "01f319297a65f1085e1e5f794d8631980f6a2d79c85fd89851f350554f3403cc",
+      "local_sha256": "01f319297a65f1085e1e5f794d8631980f6a2d79c85fd89851f350554f3403cc",
+      "identical_bytes": true
+    },
+    {
+      "archive_entry": "task-sources/Task-3.pdf",
+      "local_file": "task-sources/Task-3.pdf",
+      "archive_sha256": "e4c46d2be6c47a515fee8a72c9051bc7e1805e8df424e88880b29ada40a31d15",
+      "local_sha256": "e4c46d2be6c47a515fee8a72c9051bc7e1805e8df424e88880b29ada40a31d15",
+      "identical_bytes": true
+    },
+    {
+      "archive_entry": "task-sources/Task-4.pdf",
+      "local_file": "task-sources/Task-4.pdf",
+      "archive_sha256": "34fc185a224daaccfbc2596f9c5c40394ba11ae48fc4ef6d49d790d2582ae763",
+      "local_sha256": "34fc185a224daaccfbc2596f9c5c40394ba11ae48fc4ef6d49d790d2582ae763",
+      "identical_bytes": true
+    }
+  ]
+}
