@@ -4,7 +4,7 @@ Python 程序设计课程作业，胡楷。用 Iris 数据比较逻辑回归和�
 
 [实验报告](report/report.pdf) · [报告源码](report/main.tex) · [生成的图](outputs/) · [检查日志](results/check.txt)
 
-本地已完成，尚未向 GitHub 推送。预留仓库地址：https://github.com/mmga-137/project2-Matplotlib
+项目已推送到 GitHub：[mmga-137/project2-Matplotlib](https://github.com/mmga-137/project2-Matplotlib)。
 
 ## 运行
 
@@ -102,4 +102,4 @@ Task 4 的花朵位置、坐标范围、颜色和 scaler 固定，只改变附�
 
 本人借助 OpenAI Codex 讨论代码，实际运行程序、核对图像、分析错分样本，并对实现和结论提出质疑与反馈。报告按代码流程、运行核对、分类区域、概率图、三维与扩展结果、错分分析、评价标准和反馈列出技术参与。代码编写、自动数值检查和报告整理也有 AI 协助；课程提供原始数据与模型设置。
 
-当前仅有本地提交，尚未推送。课程图片、数据和讲义来源见 `docs/COURSE_README.md`；所有修改保留真实提交记录。
+GitHub 仓库包含源码、依赖、课程数据、生成图表、实验报告及检查记录。课程图片、数据和讲义来源见 `docs/COURSE_README.md`；所有修改保留真实提交记录。

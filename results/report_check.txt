@@ -1,11 +1,8 @@
-PASS: report/main.tex compiled with Tectonic 0.17.0 (XeTeX), exit code 0.
+PASS: GitHub and report status updated after push to main.
+PASS: report compiled with Tectonic 0.17.0 (XeTeX), exit code 0.
 PASS: 10 PDF pages = cover + 8 body pages + teacher evaluation page.
-PASS: all six core figures and two Task 4 static figures are embedded; PDF contains 8 images.
-PASS: cover experiment 2026/12/6 and submission 2026/12/7, name and student ID verified.
-PASS: eight technical participation items and actual issue/correction discussions retained.
-PASS: validation counts 41/45 and 43/45 remain consistent with outputs.
-PASS: 7 repeated samples per model operation and 3 full workflow runs; raw timing statistics verified.
-PASS: CPU, software, warm-ups, clock and timing scope stated; report timing values match timings.json.
-PASS: all 10 pages rendered and visually reviewed; timing page inspected at full size.
-PASS: compiler log has no overfull boxes.
-SHA256: 68b15902fd8ea617061e685785b4e3c15f1eb7d551c34d2bf4ff79679fc659af
+PASS: six core figures and two Task 4 static figures remain embedded.
+PASS: report contains GitHub repository URL and current pushed status.
+PASS: no stale "尚未推送", "预留仓库", or local-only status remains in report/README.
+PASS: latest report rendered and visually reviewed; no overfull boxes.
+SHA256: e5303000174d03d6582b992ccb9a55aff0ecedff59d0d240f9ed79b15d4171aa
