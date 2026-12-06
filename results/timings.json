@@ -1,0 +1,140 @@
+{
+  "measured_at": "2026-12-06T16:42:07+08:00",
+  "environment": {
+    "cpu": "AMD Ryzen 7 9700X 8-Core Processor",
+    "logical_cpus": 8,
+    "platform": "Windows-11-10.0.26300-SP0",
+    "python": "3.13.12",
+    "numpy": "2.4.2",
+    "matplotlib": "3.11.1",
+    "scikit_learn": "1.9.0",
+    "Pillow": "12.1.1",
+    "threadpools": [
+      {
+        "user_api": "blas",
+        "internal_api": "openblas",
+        "num_threads": 8,
+        "prefix": "libscipy_openblas",
+        "filepath": "C:\\Users\\HuKai\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\numpy.libs\\libscipy_openblas64_-74a408729250596b0973e69fdd954eea.dll",
+        "version": "0.3.31.dev",
+        "threading_layer": "pthreads",
+        "architecture": "SkylakeX"
+      },
+      {
+        "user_api": "openmp",
+        "internal_api": "openmp",
+        "num_threads": 8,
+        "prefix": "vcomp",
+        "filepath": "C:\\Users\\HuKai\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\sklearn\\.libs\\vcomp140.dll",
+        "version": null
+      },
+      {
+        "user_api": "blas",
+        "internal_api": "openblas",
+        "num_threads": 8,
+        "prefix": "libscipy_openblas",
+        "filepath": "C:\\Users\\HuKai\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\scipy.libs\\libscipy_openblas-197ee2fc9b4d071f7e048078cac74115.dll",
+        "version": "0.3.31.dev",
+        "threading_layer": "pthreads",
+        "architecture": "SkylakeX"
+      }
+    ]
+  },
+  "protocol": {
+    "clock": "time.perf_counter wall time",
+    "warmups_per_operation": 1,
+    "operation_repeats": 7,
+    "full_process_runs": 3,
+    "training_rows": 105,
+    "probability_queries_per_call": 19200,
+    "operations_exclude": "imports, scaling, grid creation, validation and plotting",
+    "fit_scope": "clone + fit, without reusing trained weights",
+    "full_scope": "fresh Python process: imports, data, fitting, predictions, PNG/GIF/JSON/CSV writes",
+    "full_output": "9 PNGs, 61-frame GIF, metrics JSON, validation CSV",
+    "thread_settings": "library defaults; no affinity/frequency or thread limits imposed",
+    "conditions": "normal desktop session, sequential runs, OS/font caches may be warm"
+  },
+  "models": {
+    "logistic": {
+      "fit": {
+        "samples_s": [
+          0.00242910000088159,
+          0.0020518999990599696,
+          0.0022504000007756986,
+          0.0020747000016854145,
+          0.001913200001581572,
+          0.001770599999872502,
+          0.0018328000005567446
+        ],
+        "mean_s": 0.0020461000006304986,
+        "stdev_s": 0.0002339297047156517,
+        "min_s": 0.001770599999872502,
+        "max_s": 0.00242910000088159,
+        "median_s": 0.0020518999990599696
+      },
+      "predict_proba": {
+        "samples_s": [
+          0.0009286999993491918,
+          0.0008115000018733554,
+          0.000818499996967148,
+          0.0008152999980666209,
+          0.0007669000005989801,
+          0.0007585000021208543,
+          0.000753400003304705
+        ],
+        "mean_s": 0.0008075428574686937,
+        "stdev_s": 6.0364774895296834e-05,
+        "min_s": 0.000753400003304705,
+        "max_s": 0.0009286999993491918,
+        "median_s": 0.0008115000018733554
+      }
+    },
+    "forest": {
+      "fit": {
+        "samples_s": [
+          0.04582970000046771,
+          0.04817259999981616,
+          0.04650819999733358,
+          0.04945469999802299,
+          0.04847250000239001,
+          0.044785699999920325,
+          0.04628930000035325
+        ],
+        "mean_s": 0.04707324285690057,
+        "stdev_s": 0.00166087004286265,
+        "min_s": 0.044785699999920325,
+        "max_s": 0.04945469999802299,
+        "median_s": 0.04650819999733358
+      },
+      "predict_proba": {
+        "samples_s": [
+          0.010837800000444986,
+          0.010895899999013636,
+          0.010962200001813471,
+          0.010434400002850452,
+          0.00995870000042487,
+          0.011370999996870523,
+          0.011304999999993015
+        ],
+        "mean_s": 0.010823571428772993,
+        "stdev_s": 0.0004925376886208626,
+        "min_s": 0.00995870000042487,
+        "max_s": 0.011370999996870523,
+        "median_s": 0.010895899999013636
+      }
+    }
+  },
+  "full_workflow": {
+    "samples_s": [
+      10.733862699999008,
+      9.785470200000418,
+      9.85355509999863
+    ],
+    "mean_s": 10.124295999999353,
+    "stdev_s": 0.5289967483012488,
+    "min_s": 9.785470200000418,
+    "max_s": 10.733862699999008,
+    "median_s": 9.85355509999863
+  },
+  "full_runs_match_existing_results": true
+}

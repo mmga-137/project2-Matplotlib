@@ -1,0 +1,6 @@
+logistic: fit 2.046 ms; 19200 queries 0.808 ms
+forest: fit 47.073 ms; 19200 queries 10.824 ms
+Full run 1/3: 10.734 s; results match
+Full run 2/3: 9.785 s; results match
+Full run 3/3: 9.854 s; results match
+Saved results/timings.json and report/timing_table.tex

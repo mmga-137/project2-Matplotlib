@@ -1,0 +1,12 @@
+logistic validation accuracy 41/45 = 0.911111
+SAVED logistic_regions
+SAVED logistic_probabilities
+forest validation accuracy 43/45 = 0.955556
+SAVED forest_regions
+SAVED forest_probabilities
+SAVED classifier_comparison
+SAVED boundary_3d
+SAVED probability_3d
+SAVED learning_snapshots, learning_accuracy and learning_replay.gif
+Unfinished plotting calls: 0
+All Tasks 1-4 generated in C:\Users\HuKai\AppData\Local\Temp\project2-benchmark-aqdrwfou\run-2
