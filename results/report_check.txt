@@ -1,8 +1,8 @@
-PASS: GitHub and report status updated after push to main.
 PASS: report compiled with Tectonic 0.17.0 (XeTeX), exit code 0.
 PASS: 10 PDF pages = cover + 8 body pages + teacher evaluation page.
-PASS: six core figures and two Task 4 static figures remain embedded.
-PASS: report contains GitHub repository URL and current pushed status.
-PASS: no stale "尚未推送", "预留仓库", or local-only status remains in report/README.
-PASS: latest report rendered and visually reviewed; no overfull boxes.
-SHA256: e5303000174d03d6582b992ccb9a55aff0ecedff59d0d240f9ed79b15d4171aa
+PASS: new visualization discussion distinguishes 19200 model probes from observations and validation scoring.
+PASS: eight code-related participation items included while identifying AI coding assistance.
+PASS: all six core figures and two extension figures remain in report.
+PASS: current GitHub pushed status retained in report and README.
+PASS: report rendered and revised pages visually reviewed; no overfull boxes.
+SHA256: e7b3bea3dc621d30939df9f78281534e4c9fdea05dc668bf46782cceff86cffa
